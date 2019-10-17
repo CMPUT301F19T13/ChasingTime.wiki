@@ -1,1 +1,1 @@
-![](doc/UI/1_login.png)
+![](https://github.com/CMPUT301F19T13/ChasingTime/blob/master/doc/UI/1_login.png)
