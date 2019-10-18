@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F19T13/ChasingTime/blob/master/doc/UI/4_user_detail.png)
+https://github.com/CMPUT301F19T13/ChasingTime/blob/master/UI/4_user_detail.png
