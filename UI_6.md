@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F19T13/ChasingTime/blob/master/doc/UI/6_FriendList.png)
+![](https://github.com/CMPUT301F19T13/ChasingTime/blob/master/UI/6_FriendList.png)
