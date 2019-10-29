@@ -9,7 +9,7 @@
 |US 03.01.01|As a user, I want a profile with a unique username.|N||
 |US 04.01.01|As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).|N||
 
-all user stories should be finished as well as corresponding test cases.
+all user stories should be finished along with documentations as well as corresponding test cases.
 
 Note: TC for test cases to be finished.
 
