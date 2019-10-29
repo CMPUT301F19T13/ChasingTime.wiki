@@ -1,3 +1,3 @@
-|User Story|Description|Completeness|
--------------------------------------
-||
+| User Story | Description | Completeness |
+-------------------------------------  
+|a|b|c|
