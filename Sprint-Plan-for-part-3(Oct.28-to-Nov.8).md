@@ -1,4 +1,4 @@
-| User Story | Description | Completeness(Y/N) | Contributor |
+| User Story | Description | Completeness(Y/TC/N) | Contributor |
 | ------------- | ------------- | ------------- | ------------- | 
 |US 01.01.01|As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.|N||
 |US 01.02.01|As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.|N||
@@ -8,3 +8,8 @@
 |US 02.01.01|As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).|N||
 |US 03.01.01|As a user, I want a profile with a unique username.|N||
 |US 04.01.01|As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).|N||
+
+all user stories should be finished as well as corresponding test cases.
+
+Note: TC for test cases to be finished.
+
