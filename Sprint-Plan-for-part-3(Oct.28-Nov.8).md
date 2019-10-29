@@ -1,0 +1,10 @@
+| User Story | Description | Completeness(Y/N) | Contributor |
+| ------------- | ------------- | ------------- | ------------- | 
+|US 01.01.01|As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.|N||
+|US 01.02.01|As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.|N||
+|US 01.03.01|As a participant, I want to view a given mood event and all its available details.|N||
+|US 01.04.01|As a participant, I want to edit the details of a given mood event of mine.|N||
+|US 01.05.01|As a participant, I want to delete a given mood event of mine.|N||
+|US 02.01.01|As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).|N||
+|US 03.01.01|As a user, I want a profile with a unique username.|N||
+|US 04.01.01|As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).|N||
