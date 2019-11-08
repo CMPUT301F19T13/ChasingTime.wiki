@@ -1,2 +1,2 @@
 basic UML graph of the project
-![](https://github.com/CMPUT301F19T13/ChasingTime/blob/master/UML.png)
+![](https://github.com/CMPUT301F19T13/ChasingTime/blob/master/301projectUML_v2.png)
