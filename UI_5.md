@@ -1,1 +1,0 @@
-![](https://github.com/CMPUT301F19T13/ChasingTime/blob/master/UI/5_MessAndFriend.png)
