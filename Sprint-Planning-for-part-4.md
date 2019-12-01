@@ -1,6 +1,6 @@
 | User Story | Description | Completeness(Y/TC/N) |Estimate Finish Date | Actual Finish Date|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|US 02.03.01|As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.(that have locations).|N|Week2|| 
+|US 02.03.01|As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.(that have locations).|Y|Week2|Week2| 
 |US 04.02.01|As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.|N|Week2||
 |US 05.01.01|As a participant, I want to ask another participant to follow their most recent mood event.|TC|Week2|Week2|
 |US 05.02.01|As a participant, I want to grant another participant permission to follow my most recent mood event.|N|Week2||
